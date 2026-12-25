@@ -77,8 +77,10 @@ def prepare_render():
             bpy.ops.object.convert(target="MESH")
     for o in bpy.context.scene.objects:
         if o.type=="MESH":
-            o["ttc_group"]=o.name
-            o["ttc_kind"]="mesh"
+            if "ttc_group" not in o:
+                o["ttc_group"]=o.name
+            if "ttc_kind" not in o:
+                o["ttc_kind"]="mesh"
     bpy.context.view_layer.update()
 
 

@@ -62,6 +62,89 @@ class Model:
 
 
 class SceneWorkflowTests(unittest.TestCase):
+    def test_components_save_edit_cache_and_inherit_category(self):
+        class ComponentModel(Model):
+            analyses=0
+            def analyze_reference(self,*args):
+                self.analyses+=1
+                return "same photo analysis"
+            def choose_scene_action(self,*args):
+                raise AssertionError("Structured scenes must not request Python from the LLM")
+            def plan_components(self,content,object_type,profile):
+                self.calls+=1
+                self.last=json.loads(content[0]["text"])
+                self.options=(object_type,profile)
+                patch={"room":{"size":[8,12,3.5]},"upsert":[
+                    {"id":"desk","kind":"desk","position":[0,0,.4],"size":[2,1,.8]}]}
+                if self.last["scene_description"]:
+                    patch={"upsert":[{"id":"desk","color":"#FF0000"}]}
+                return {"patch":patch,"summary":"ready","assumptions":"estimated"}
+            def review_generated(self,*args):
+                return {"status":"pass","summary":"OK"}
+        with tempfile.TemporaryDirectory() as temp:
+            store=Store(temp)
+            pid=store.create_project("studio")
+            photo=store.add_photo(pid,"room.jpg",b"photo")
+            model=ComponentModel()
+            runner=SimpleNamespace(executable="",timeout=5)
+            vid,_=execute_scene(store,pid,None,"build",[photo],model,runner,session_factory=MockSession,
+                                object_type="studio",generation_profile="compact")
+            base=store.versions(pid)[0]
+            self.assertEqual(base["spec"]["object_type"],"studio")
+            self.assertTrue((store.artifact_dir(pid,vid)/"scene_description.json").is_file())
+            execute_scene(store,pid,base,"red desk",[photo],model,runner,session_factory=MockSession)
+            edited=store.versions(pid)[0]
+            self.assertEqual(model.analyses,1)
+            self.assertTrue(edited["review"]["timings"]["reference_analysis_cached"])
+            self.assertEqual(model.calls,2)
+            self.assertEqual(model.options,("studio","compact"))
+            self.assertEqual(edited["spec"]["scene_description"]["room"],base["spec"]["scene_description"]["room"])
+            self.assertEqual(edited["spec"]["scene_description"]["components"][0]["color"],"#FF0000")
+            self.assertEqual(edited["review"]["assumptions"],"estimated")
+            self.assertNotIn("scene_description",model.last["base_spec"])
+            self.assertEqual(edited["review"]["timings"]["attempts"][0]["model_calls"],1)
+            with self.assertRaises(ValueError):
+                execute_scene(store,pid,base,"change type",[],model,runner,object_type="product")
+
+    def test_component_validation_retries_without_photos(self):
+        class ComponentModel(Model):
+            contents=[]
+            def plan_components(self,content,*args):
+                self.calls+=1
+                self.contents.append(content)
+                return {"patch":{"room":{"size":[8,12,3.5] if self.calls>1 else [0,12,3.5]}},
+                        "summary":"room","assumptions":""}
+        with tempfile.TemporaryDirectory() as temp:
+            store=Store(temp)
+            pid=store.create_project("studio retry")
+            photo=store.add_photo(pid,"room.jpg",b"photo")
+            model=ComponentModel()
+            execute_scene(store,pid,None,"build",[photo],model,SimpleNamespace(executable="",timeout=5),
+                          session_factory=MockSession,object_type="studio")
+            self.assertEqual(model.calls,2)
+            self.assertEqual([sum(b["type"]=="image_url" for b in c) for c in model.contents],[1,0])
+            self.assertIn("validation_error",json.loads(model.contents[1][0]["text"]))
+            self.assertEqual(len(MockSession.instances[-1].calls),1)
+
+    def test_component_repair_rolls_back_description_and_geometry(self):
+        class ComponentModel(Model):
+            def plan_components(self,content,*args):
+                self.calls+=1
+                patch={"room":{"size":[8,12,3.5]}} if self.calls==1 else {"room":{"size":[-1,12,3.5]}}
+                return {"patch":patch,"summary":"room","assumptions":"original"}
+        with tempfile.TemporaryDirectory() as temp:
+            store=Store(temp)
+            pid=store.create_project("studio rollback")
+            model=ComponentModel()
+            execute_scene(store,pid,None,"build",[],model,SimpleNamespace(executable="",timeout=5),max_repairs=1,
+                          session_factory=MockSession,object_type="studio")
+            row=store.versions(pid)[0]
+            self.assertEqual(model.calls,3)
+            self.assertTrue(row["review"]["repair_failed"])
+            self.assertEqual(row["spec"]["scene_description"]["room"]["size"],[8,12,3.5])
+            self.assertEqual(row["spec"]["object_count"],1)
+            self.assertEqual(row["review"]["repairs_completed"],0)
+
     def test_finalize_skips_done_and_preserves_visual_review_and_repair(self):
         class FastModel(Model):
             def choose_scene_action(self,content):

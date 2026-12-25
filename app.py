@@ -10,6 +10,7 @@ from ttc3d.generated_pipeline import execute_generated
 from ttc3d.scene_pipeline import execute_scene
 from ttc3d.spec import RackSpec
 from ttc3d.viewer import viewer_html, ASSETS
+from ttc3d.object_types import OBJECT_TYPES, TYPE_HELP, GENERATION_PROFILES, STRUCTURED_TYPES
 
 st.set_page_config(page_title="TTC 3D",page_icon="📐",layout="wide",initial_sidebar_state="expanded")
 st.markdown("""<style>
@@ -110,8 +111,27 @@ with st.sidebar:
                   key=f"mode-{pid}-{parent}",disabled=bool(base),
                   help="Полный bpy работает с текущей сценой; ограниченный Python и прежние версии сохраняются.")
     full_bpy=mode.startswith("Полный")
-    trusted=False
+    stored_type=base["spec"].get("object_type","generic") if base else "generic"
     if full_bpy:
+        object_type=st.selectbox("Тип объекта",list(OBJECT_TYPES),format_func=OBJECT_TYPES.get,
+                                index=list(OBJECT_TYPES).index(stored_type),
+                                key=f"object-type-{pid}-{parent}",disabled=bool(base),
+                                help="Тип сохраняется в версии и определяет сценарий построения. Для другого типа выберите «Новая модель».")
+        st.caption(TYPE_HELP[object_type])
+        stored_profile=base["spec"].get("generation_profile","standard") if base else "compact"
+        generation_profile=st.selectbox("Профиль генерации",list(GENERATION_PROFILES),
+                                       format_func=lambda x:GENERATION_PROFILES[x]["label"],
+                                       index=list(GENERATION_PROFILES).index(stored_profile),
+                                       key=f"generation-profile-{pid}-{parent}",
+                                       help="Компактный: короче ответы, меньше контекст и число шагов агента. Полный: больше бюджет для сложной геометрии. Модель API остаётся выбранной в .env.")
+    else:
+        object_type="generic" if mode.startswith("Генеративное") else "rack"
+        st.selectbox("Тип объекта",[object_type],format_func=OBJECT_TYPES.get,
+                     key=f"legacy-object-type-{pid}-{parent}-{object_type}",disabled=True,
+                     help="Выбор категорий доступен в режиме «Полный Blender API (bpy)» для новой модели.")
+    structured=full_bpy and object_type in STRUCTURED_TYPES
+    trusted=False
+    if full_bpy and not structured:
         st.warning("Без песочницы: сгенерированный Python выполняется с правами вашего пользователя.")
         trusted=st.checkbox("Разрешаю выполнение доверенного Python-кода",key=f"trust-{pid}")
 left,right=st.columns([1,1.65],gap="large")
@@ -124,15 +144,21 @@ with left:
         with st.chat_message(msg["role"]):
             st.markdown(msg["content"])
     if not messages:
-        st.info("Загрузите фотографии или опишите стеллаж: размеры, секции, ярусы, цвета.")
-        st.markdown("**Пример:** Создай стеллаж из 3 секций шагом 2 м, высотой 3 м, с 4 ярусами и оранжевыми балками.")
+        examples={
+            "studio":"Создай студию 8 × 12 м, высота 3,5 м: акустические панели на боковых стенах, стол, кресло и две колонки. Покажи помещение в разрезе.",
+            "rack":"Создай стеллаж из 3 секций шагом 2 м, высотой 3 м, с 4 ярусами и оранжевыми балками.",
+            "product":"Создай предмет по фотографиям. Сохрани силуэт, пропорции, характерные детали и цвета.",
+            "generic":"Создай 3D-модель по фотографиям и описанию. Сохрани пропорции, количество деталей и материалы.",
+        }
+        st.info("Загрузите фотографии или опишите объект: размеры, составные части, расположение и цвета.")
+        st.markdown("**Пример:** "+examples[object_type])
     with st.form(f"request-{pid}",clear_on_submit=True):
-        request=st.text_area("Запрос или правка",placeholder="Добавь пятый ярус и сделай стойки синими…",
+        request=st.text_area("Запрос или правка",placeholder="Опишите объект или изменения текущей модели…",
                              max_chars=MAX_REQUEST,height=105)
         submit=st.form_submit_button("Построить модель" if not base else "Создать новую версию",
                                      type="primary",width="stretch")
     if submit:
-        if full_bpy and not trusted:
+        if full_bpy and not structured and not trusted:
             st.warning("Подтвердите выполнение доверенного Python-кода в боковой панели.")
         elif not request.strip():
             st.warning("Введите запрос.")
@@ -145,7 +171,8 @@ with left:
                 vid,seq=workflow(store,pid,base,request,[photo_map[x] for x in selected],model,
                                 BlenderRunner(settings.blender_path,settings.blender_timeout),
                                 max_repairs=settings.max_repairs if repair else 0,
-                                history_turns=history_turns,progress=lambda s:status.write(s))
+                                history_turns=history_turns,progress=lambda s:status.write(s),
+                                **({"object_type":object_type,"generation_profile":generation_profile} if full_bpy else {}))
                 # Widget value may only be changed before next widget instantiation.
                 st.session_state[f"pending-version-{pid}"]=vid
                 status.update(label=f"Версия v{seq} готова",state="complete")
@@ -164,14 +191,16 @@ with right:
         folder=store.root/base["path"]
         if generated_base:
             st.metric("Объекты геометрии",base["spec"]["object_count"])
-            st.caption("Сценарий создан ИИ. Габариты ориентировочные.")
+            saved_type=base["spec"].get("object_type","generic")
+            st.caption(OBJECT_TYPES[saved_type]+" · Габариты ориентировочные.")
         else:
             spec=RackSpec(**base["spec"])
             cols=st.columns(4)
             for col,label,value in zip(cols,("Ширина","Глубина","Высота","Секции / ярусы"),
                                        (f"{spec.width_m:.2f} м",f"{spec.depth_m:.2f} м",f"{spec.height_m:.2f} м",f"{spec.bays} / {spec.levels}")):
                 col.metric(label,value)
-        view_tab, render_tab, spec_tab=st.tabs(["Интерактивный GLB","Рендеры и проверка","Python-код" if generated_base else "Параметры"])
+        component_description=base["spec"].get("scene_description")
+        view_tab, render_tab, spec_tab=st.tabs(["Интерактивный GLB","Рендеры и проверка","Описание сцены" if component_description else ("Python-код" if generated_base else "Параметры")])
         with view_tab:
             if (folder/"rack.glb").is_file():
                 try:
@@ -185,6 +214,8 @@ with right:
                 files.append(("model.py","text/x-python"))
             if base_mode=="bpy":
                 files.append(("scene.blend","application/octet-stream"))
+            if component_description:
+                files.append(("scene_description.json","application/json"))
             links=st.columns(len(files))
             for c,(filename,mime) in zip(links,files):
                 if (folder/filename).is_file():
@@ -242,7 +273,13 @@ with right:
                                "Контроль, с":round(x["review_seconds"],1)} for x in attempts])
                     st.caption("Время запросов агента не включает отдельные запросы анализа фото и визуального контролёра.")
         with spec_tab:
-            if generated_base:
+            if component_description:
+                st.caption("Планировка и компоненты. Правки меняют параметры выбранных частей сцены.")
+                st.json(component_description)
+                if (folder/"model.py").is_file():
+                    with st.expander("Код сборки Blender"):
+                        st.code((folder/"model.py").read_text(encoding="utf-8"),language="python")
+            elif generated_base:
                 if (folder/"model.py").is_file():
                     if base_mode=="bpy":
                         st.caption("Журнал Python-команд текущей версии. Для продолжения используется scene.blend.")
