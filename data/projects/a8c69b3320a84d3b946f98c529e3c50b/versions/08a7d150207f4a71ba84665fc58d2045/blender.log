@@ -1,0 +1,1478 @@
+INFO Draco mesh compression is available, use library at D:\Tools\blender-4.5.18\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+17:11:30 | INFO: Starting glTF 2.0 export
+17:11:30 | INFO: Extracting primitive: Cube
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.001
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.002
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.003
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.004
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.005
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.006
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.007
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.008
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.009
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.010
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.011
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.012
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.013
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.014
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.015
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.016
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.017
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.018
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.019
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.020
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.021
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.022
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.023
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.024
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.025
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.026
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.027
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.028
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.029
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.030
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.031
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.032
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.033
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.034
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.035
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.036
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.037
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.038
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.039
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.040
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.041
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.042
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.043
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.044
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.045
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.046
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.047
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.048
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.049
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.050
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.051
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.052
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.053
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.054
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.055
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.056
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.057
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.058
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.059
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.060
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.061
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.062
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.063
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.064
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.065
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.066
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.067
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.068
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.069
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.070
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.071
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.072
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.073
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.074
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.075
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.076
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.077
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.078
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.079
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.080
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.081
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.082
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.083
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.084
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.085
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.086
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.087
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.088
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.089
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.090
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.091
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.092
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.093
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.094
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.095
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.096
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.097
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.098
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.099
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.100
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.101
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.102
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.103
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.104
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.105
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.106
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.107
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.108
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.109
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.110
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.111
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.112
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.113
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.114
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.115
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.116
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.117
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.118
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.119
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.120
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.121
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.122
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.123
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.124
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.125
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.126
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.127
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.128
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.129
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.130
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.131
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.132
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.133
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.134
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.135
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.136
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.137
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.138
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.139
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.140
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.141
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.142
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.143
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.144
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.145
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.146
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.147
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.148
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.149
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.150
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.151
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.152
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.153
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.154
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.155
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.156
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.157
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.158
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.159
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.160
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.161
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.162
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.163
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.164
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.165
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.166
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.167
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.168
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.169
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.170
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.171
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.172
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.173
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.174
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.175
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.176
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.177
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.178
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.179
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.180
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.181
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.182
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.183
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.184
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.185
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.186
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.187
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.188
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.189
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.190
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.191
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.192
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.193
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.194
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.195
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.196
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.197
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.198
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.199
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.200
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.201
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.202
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.203
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.204
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.205
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.206
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.207
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.208
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.209
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.210
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.211
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.212
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.213
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.214
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.215
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.216
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.217
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.218
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.219
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.220
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.221
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.222
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.223
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.224
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.225
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.226
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.227
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.228
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.229
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.230
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.231
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.232
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.233
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.234
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Extracting primitive: Cube.235
+17:11:30 | INFO: Primitives created: 1
+17:11:30 | INFO: Finished glTF 2.0 export in 0.42900919914245605 s
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | post
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hole.009
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hole.014
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.003
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.004
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.005
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.005
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.006
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.006
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.007
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.007
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.008
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.008
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.009
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.009
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.010
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.010
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox.002
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.011
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.012
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.012
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.013
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.014
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.014
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.015
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.015
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.016
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.016
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.017
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.017
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.018
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.018
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.019
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.019
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.020
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.020
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.021
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.021
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.022
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.022
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.023
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.023
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.024
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.024
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.025
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.025
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.026
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.026
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.027
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.027
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.028
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.028
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.029
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.029
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.030
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.030
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.031
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.031
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.032
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.032
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.033
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.033
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.034
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.034
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.035
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.035
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.036
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.036
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.037
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.037
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.038
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.038
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.039
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.039
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.040
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.040
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.041
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.041
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.042
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.042
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.043
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.043
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.044
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.044
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.045
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.045
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.046
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.046
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.047
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.047
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.048
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.048
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.049
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.049
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.050
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.050
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.051
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.051
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.052
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.052
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.053
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.053
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.054
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.054
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.055
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.055
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render floor
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.004
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.005
+Fra:1 Mem:29.21M (Peak 29.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.006
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.007
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.007
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d.001
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c.001
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d.001
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.001
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.002
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.003
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.004
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.001
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.001
+Fra:1 Mem:29.23M (Peak 29.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.001
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.005
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.006
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.007
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.008
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.009
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.002
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.002
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.002
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.010
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.011
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.012
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.013
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.014
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.003
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.003
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.007
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.003
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.015
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.016
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.017
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.018
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.019
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot
+Fra:1 Mem:29.25M (Peak 29.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.001
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.001
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.001
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.002
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.002
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.002
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.003
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.003
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.003
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.001
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.001
+Fra:1 Mem:29.26M (Peak 29.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.002
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.002
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.003
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.003
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.004
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.004
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.005
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.005
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.006
+Fra:1 Mem:29.27M (Peak 29.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.006
+Fra:1 Mem:29.30M (Peak 29.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:20.97M (Peak 29.30M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.97M (Peak 29.30M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:20.97M (Peak 29.30M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:20.97M (Peak 29.30M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:21.06M (Peak 29.30M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:21.06M (Peak 29.30M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:21.06M (Peak 29.30M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:21.06M (Peak 29.30M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:21.06M (Peak 29.30M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:21.06M (Peak 29.30M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:21.11M (Peak 29.30M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:21.11M (Peak 29.30M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:21.11M (Peak 29.30M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:21.11M (Peak 29.30M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:21.11M (Peak 29.30M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:21.18M (Peak 29.30M) | Time:00:00.05 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:21.15M (Peak 29.30M) | Time:00:00.05 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:21.15M (Peak 29.30M) | Time:00:00.05 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:21.15M (Peak 29.30M) | Time:00:00.05 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:21.15M (Peak 29.30M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:21.15M (Peak 29.30M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:21.24M (Peak 29.30M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:21.25M (Peak 29.30M) | Time:00:00.06 | Mem:0.39M, Peak:0.47M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.25M (Peak 29.30M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:21.25M (Peak 29.30M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:21.25M (Peak 29.30M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:21.25M (Peak 29.30M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:76.03M (Peak 76.03M) | Time:00:00.15 | Remaining:00:01.37 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:02.38 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:02.38 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Finished
+Saved: 'D:\python_project\ttc_3d\data\projects\a8c69b3320a84d3b946f98c529e3c50b\versions\08a7d150207f4a71ba84665fc58d2045.work\attempt-1\angle.png'
+Time: 00:02.67 (Saving: 00:00.28)
+
+Fra:1 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | post
+Fra:1 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hole.007
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hole.013
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.002
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.004
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.005
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.005
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.006
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.006
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.007
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.007
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.008
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.008
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.009
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.009
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.010
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox.002
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.011
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.011
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.012
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.012
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.013
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.013
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.014
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.014
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.015
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.015
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.016
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.016
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.017
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.017
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.018
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.018
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.019
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.019
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.020
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.020
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.021
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.021
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.022
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.022
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.023
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.023
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.024
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.024
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.025
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.025
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.026
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.026
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.027
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.027
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.028
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.028
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.029
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.029
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.030
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.030
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.031
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.031
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.032
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.032
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.033
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.033
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.034
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.034
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.035
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.035
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.036
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.036
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.037
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.037
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.038
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.038
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.039
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.039
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.040
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.040
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.041
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.041
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.042
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.042
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.043
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.043
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.044
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.044
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.045
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.045
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.046
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.046
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.047
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.047
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.048
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.048
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.049
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.049
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.050
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.050
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.051
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.051
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.052
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.052
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.053
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.053
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.054
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.054
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.055
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.055
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.007
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.002
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.002
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.003
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.003
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.001
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.002
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.003
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.004
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.005
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.006
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.007
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.007
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.003
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.004
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.005
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.006
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.007
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.008
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.009
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.010
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.011
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.012
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.013
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.014
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.006
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.015
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.016
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.017
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.018
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.019
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.004
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.004
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.005
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.005
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:21.17M (Peak 29.22M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.46M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:76.03M (Peak 76.03M) | Time:00:00.08 | Remaining:00:00.37 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:01.36 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:01.36 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Finished
+Saved: 'D:\python_project\ttc_3d\data\projects\a8c69b3320a84d3b946f98c529e3c50b\versions\08a7d150207f4a71ba84665fc58d2045.work\attempt-1\front.png'
+Time: 00:01.46 (Saving: 00:00.10)
+
+Fra:1 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | post
+Fra:1 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hole.006
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.004
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.004
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.005
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.005
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.006
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.006
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.007
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.007
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.008
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.008
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.009
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox.002
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.010
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.010
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.011
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.011
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.012
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.012
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.013
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.013
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.014
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.014
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.015
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.015
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.016
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.016
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.017
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.017
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.018
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.018
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.019
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.019
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.020
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.020
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.021
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.021
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.022
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.022
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.023
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.023
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.024
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.024
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.025
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox.001
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.025
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.026
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.026
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.027
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.027
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.028
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.029
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.029
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.030
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.030
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.031
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.031
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.032
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.032
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.033
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.033
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.034
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.034
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.035
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.035
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.036
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.036
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.037
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.037
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.038
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.038
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.039
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.039
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.040
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.040
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.041
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.041
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.042
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.042
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.043
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.043
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.044
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.044
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.045
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.045
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.046
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.046
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.047
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.047
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.048
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.048
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.049
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.049
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.050
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.050
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.051
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.051
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.052
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.052
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.053
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.053
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.054
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.054
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.055
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.055
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.007
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.002
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.002
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.003
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.003
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.001
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.002
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.003
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.004
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.005
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.006
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.007
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.007
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.003
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.004
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.005
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.006
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.007
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.008
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.009
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.010
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.011
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.012
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.013
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.006
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.014
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.015
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.016
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.017
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.018
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.019
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.004
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.004
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.006
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.005
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.005
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:21.17M (Peak 29.22M) | Time:00:00.05 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.06 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.46M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:76.03M (Peak 76.03M) | Time:00:00.08 | Remaining:00:00.29 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:01.28 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:01.28 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Finished
+Saved: 'D:\python_project\ttc_3d\data\projects\a8c69b3320a84d3b946f98c529e3c50b\versions\08a7d150207f4a71ba84665fc58d2045.work\attempt-1\side.png'
+Time: 00:01.37 (Saving: 00:00.08)
+
+Fra:1 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | post
+Fra:1 Mem:29.05M (Peak 29.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hole.004
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | base.003
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.004
+Fra:1 Mem:29.06M (Peak 29.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.004
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.005
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.005
+Fra:1 Mem:29.07M (Peak 29.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.006
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.006
+Fra:1 Mem:29.08M (Peak 29.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.007
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.007
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.008
+Fra:1 Mem:29.09M (Peak 29.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.008
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.009
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.009
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.010
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.010
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.011
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.011
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.012
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.012
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.013
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.013
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.014
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.014
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.015
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.015
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.016
+Fra:1 Mem:29.10M (Peak 29.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.016
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.017
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.017
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.018
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.018
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.019
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.019
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.020
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.020
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.021
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.021
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.022
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.022
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.023
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.023
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.024
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.024
+Fra:1 Mem:29.11M (Peak 29.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox.001
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Softbox
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.026
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.027
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.027
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.028
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.028
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.029
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.029
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.030
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.030
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.031
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.031
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.032
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.032
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.033
+Fra:1 Mem:29.12M (Peak 29.12M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.033
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.034
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.034
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.035
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.035
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.036
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.036
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.037
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.037
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.038
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.038
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.039
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.039
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.040
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.040
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.041
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.007
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.041
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.042
+Fra:1 Mem:29.13M (Peak 29.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.042
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.043
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.043
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.044
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.044
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.045
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.045
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.046
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.046
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.047
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.047
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.048
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.048
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.049
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.049
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.050
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.050
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.051
+Fra:1 Mem:29.14M (Peak 29.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.051
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.052
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.052
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.053
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.053
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.054
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.054
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_f.055
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | slot_b.055
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.007
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.001
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.002
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.002
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_lo.003
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | label_hi.003
+Fra:1 Mem:29.15M (Peak 29.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.001
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.002
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.003
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.004
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.005
+Fra:1 Mem:29.16M (Peak 29.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.006
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | h_br.007
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3a.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.006
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3b.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d1d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d2d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3c.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | d3d.001
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top
+Fra:1 Mem:29.17M (Peak 29.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.003
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.004
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.001
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.005
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.006
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.007
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.008
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.009
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.002
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.010
+Fra:1 Mem:29.18M (Peak 29.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.011
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.012
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.013
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.014
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.006
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_main.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_top.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | beam_bot.003
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.015
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.016
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.017
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.018
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rib.019
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.001
+Fra:1 Mem:29.19M (Peak 29.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_top.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cross_bot.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.001
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.002
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.003
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.004
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.004
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | clamp.005
+Fra:1 Mem:29.20M (Peak 29.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tongue.005
+Fra:1 Mem:29.22M (Peak 29.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:20.97M (Peak 29.22M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:21.05M (Peak 29.22M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:21.11M (Peak 29.22M) | Time:00:00.05 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:21.17M (Peak 29.22M) | Time:00:00.05 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:21.15M (Peak 29.22M) | Time:00:00.05 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.29M, Peak:0.38M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.38M, Peak:0.38M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:21.24M (Peak 29.22M) | Time:00:00.05 | Mem:0.46M, Peak:0.46M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.38M, Peak:0.46M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:21.25M (Peak 29.22M) | Time:00:00.06 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:76.03M (Peak 76.03M) | Time:00:00.08 | Remaining:00:00.37 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:01.34 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:98.92M (Peak 133.25M) | Time:00:01.34 | Mem:54.83M, Peak:54.83M | Scene, ViewLayer | Finished
+Saved: 'D:\python_project\ttc_3d\data\projects\a8c69b3320a84d3b946f98c529e3c50b\versions\08a7d150207f4a71ba84665fc58d2045.work\attempt-1\top.png'
+Time: 00:01.43 (Saving: 00:00.08)
+
+
+Info: Saved as "rack.blend"
+
+Blender quit

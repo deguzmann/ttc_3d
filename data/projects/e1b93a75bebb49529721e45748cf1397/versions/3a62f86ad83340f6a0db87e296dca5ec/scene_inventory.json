@@ -1,0 +1,225 @@
+{
+  "mesh_count": 46,
+  "dimensions_m": [
+    1.45,
+    2.66,
+    4.5
+  ],
+  "groups": [
+    {
+      "name": "base_plate",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 0.02,
+      "center_x_counts": {
+        "-0.6": 2,
+        "0.6": 2
+      },
+      "center_y_counts": {
+        "-1.2": 2,
+        "1.2": 2
+      },
+      "center_z_counts": {
+        "0.01": 4
+      }
+    },
+    {
+      "name": "upright",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 4.5,
+      "center_x_counts": {
+        "-0.6": 2,
+        "0.6": 2
+      },
+      "center_y_counts": {
+        "-1.2": 2,
+        "1.2": 2
+      },
+      "center_z_counts": {
+        "2.25": 4
+      }
+    },
+    {
+      "name": "beam_profile",
+      "kind": "beam",
+      "count": 8,
+      "z_min": 1.75,
+      "z_max": 3.65,
+      "center_x_counts": {
+        "0.0": 8
+      },
+      "center_y_counts": {
+        "-1.26": 2,
+        "-1.14": 2,
+        "1.14": 2,
+        "1.26": 2
+      },
+      "center_z_counts": {
+        "3.6": 4,
+        "1.8": 4
+      }
+    },
+    {
+      "name": "lock_l",
+      "kind": "box",
+      "count": 8,
+      "z_min": 1.7,
+      "z_max": 3.7,
+      "center_x_counts": {
+        "-0.6": 8
+      },
+      "center_y_counts": {
+        "-1.26": 2,
+        "-1.14": 2,
+        "1.14": 2,
+        "1.26": 2
+      },
+      "center_z_counts": {
+        "3.6": 4,
+        "1.8": 4
+      }
+    },
+    {
+      "name": "lock_r",
+      "kind": "box",
+      "count": 8,
+      "z_min": 1.7,
+      "z_max": 3.7,
+      "center_x_counts": {
+        "0.6": 8
+      },
+      "center_y_counts": {
+        "-1.26": 2,
+        "-1.14": 2,
+        "1.14": 2,
+        "1.26": 2
+      },
+      "center_z_counts": {
+        "3.6": 4,
+        "1.8": 4
+      }
+    },
+    {
+      "name": "brace_top1",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.7875,
+      "z_max": 3.6125,
+      "center_x_counts": {
+        "0.0": 2
+      },
+      "center_y_counts": {
+        "-1.2": 1,
+        "1.2": 1
+      },
+      "center_z_counts": {
+        "2.7": 2
+      }
+    },
+    {
+      "name": "brace_top2",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.7875,
+      "z_max": 3.6125,
+      "center_x_counts": {
+        "0.0": 2
+      },
+      "center_y_counts": {
+        "-1.2": 1,
+        "1.2": 1
+      },
+      "center_z_counts": {
+        "2.7": 2
+      }
+    },
+    {
+      "name": "brace_bot_left",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.0925,
+      "z_max": 1.8075,
+      "center_x_counts": {
+        "-0.3": 2
+      },
+      "center_y_counts": {
+        "-1.2": 1,
+        "1.2": 1
+      },
+      "center_z_counts": {
+        "0.95": 2
+      }
+    },
+    {
+      "name": "brace_bot_right",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.0925,
+      "z_max": 1.8075,
+      "center_x_counts": {
+        "0.3": 2
+      },
+      "center_y_counts": {
+        "-1.2": 1,
+        "1.2": 1
+      },
+      "center_z_counts": {
+        "0.95": 2
+      }
+    },
+    {
+      "name": "cross_top",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 3.575,
+      "z_max": 3.625,
+      "center_x_counts": {
+        "-0.6": 1,
+        "0.6": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.6": 2
+      }
+    },
+    {
+      "name": "cross_mid",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.775,
+      "z_max": 1.825,
+      "center_x_counts": {
+        "-0.6": 1,
+        "0.6": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "1.8": 2
+      }
+    },
+    {
+      "name": "cross_low",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.08,
+      "z_max": 0.12,
+      "center_x_counts": {
+        "-0.6": 1,
+        "0.6": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.1": 2
+      }
+    }
+  ]
+}
