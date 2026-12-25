@@ -1,0 +1,212 @@
+{
+  "mesh_count": 28,
+  "dimensions_m": [
+    2.85,
+    1.25,
+    4.0
+  ],
+  "groups": [
+    {
+      "name": "Upright",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 4.0,
+      "center_x_counts": {
+        "-1.35": 2,
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "-0.55": 2,
+        "0.55": 2
+      },
+      "center_z_counts": {
+        "2.0": 4
+      }
+    },
+    {
+      "name": "BasePlate",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 0.012,
+      "center_x_counts": {
+        "-1.35": 2,
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "-0.55": 2,
+        "0.55": 2
+      },
+      "center_z_counts": {
+        "0.006": 4
+      }
+    },
+    {
+      "name": "Brace1",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.1453,
+      "z_max": 2.8547,
+      "center_x_counts": {
+        "-1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "1.5": 2
+      }
+    },
+    {
+      "name": "Brace2",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.1453,
+      "z_max": 2.8547,
+      "center_x_counts": {
+        "-1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "1.5": 2
+      }
+    },
+    {
+      "name": "Brace3",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.9937,
+      "z_max": 3.9063,
+      "center_x_counts": {
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "2.95": 2
+      }
+    },
+    {
+      "name": "Brace4",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.9937,
+      "z_max": 3.9063,
+      "center_x_counts": {
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "2.95": 2
+      }
+    },
+    {
+      "name": "Beam_Top",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.94,
+      "z_max": 3.86,
+      "center_x_counts": {
+        "0.0": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.8": 1,
+        "2.0": 1
+      }
+    },
+    {
+      "name": "Beam_Bottom",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.94,
+      "z_max": 3.86,
+      "center_x_counts": {
+        "0.0": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.8": 1,
+        "2.0": 1
+      }
+    },
+    {
+      "name": "Side_Beam_L1",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.94,
+      "z_max": 3.86,
+      "center_x_counts": {
+        "-1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.8": 1,
+        "2.0": 1
+      }
+    },
+    {
+      "name": "Side_Beam_R1",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.94,
+      "z_max": 3.86,
+      "center_x_counts": {
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.8": 1,
+        "2.0": 1
+      }
+    },
+    {
+      "name": "Front_Beam",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.94,
+      "z_max": 3.86,
+      "center_x_counts": {
+        "-1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.8": 1,
+        "2.0": 1
+      }
+    },
+    {
+      "name": "Back_Beam",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.94,
+      "z_max": 3.86,
+      "center_x_counts": {
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.8": 1,
+        "2.0": 1
+      }
+    }
+  ]
+}
