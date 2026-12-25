@@ -1,0 +1,842 @@
+{
+  "mesh_count": 52,
+  "dimensions_m": [
+    0.4561,
+    0.161,
+    0.54
+  ],
+  "groups": [
+    {
+      "name": "Base",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.02,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.01": 1
+      }
+    },
+    {
+      "name": "Pant_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.11,
+      "z_max": 0.21,
+      "center_x_counts": {
+        "-0.025": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.16": 1
+      }
+    },
+    {
+      "name": "Boot_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.12,
+      "center_x_counts": {
+        "-0.025": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.06": 1
+      }
+    },
+    {
+      "name": "Toe_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.03,
+      "center_x_counts": {
+        "-0.025": 1
+      },
+      "center_y_counts": {
+        "-0.025": 1
+      },
+      "center_z_counts": {
+        "0.015": 1
+      }
+    },
+    {
+      "name": "Heel_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.04,
+      "center_x_counts": {
+        "-0.025": 1
+      },
+      "center_y_counts": {
+        "0.02": 1
+      },
+      "center_z_counts": {
+        "0.02": 1
+      }
+    },
+    {
+      "name": "Pant_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.11,
+      "z_max": 0.21,
+      "center_x_counts": {
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.16": 1
+      }
+    },
+    {
+      "name": "Boot_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.12,
+      "center_x_counts": {
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.06": 1
+      }
+    },
+    {
+      "name": "Toe_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.03,
+      "center_x_counts": {
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "-0.025": 1
+      },
+      "center_z_counts": {
+        "0.015": 1
+      }
+    },
+    {
+      "name": "Heel_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.04,
+      "center_x_counts": {
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "0.02": 1
+      },
+      "center_z_counts": {
+        "0.02": 1
+      }
+    },
+    {
+      "name": "Lever",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.06,
+      "z_max": 0.34,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.055": 1
+      },
+      "center_z_counts": {
+        "0.2": 1
+      }
+    },
+    {
+      "name": "LeverHandle",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.335,
+      "z_max": 0.345,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.055": 1
+      },
+      "center_z_counts": {
+        "0.34": 1
+      }
+    },
+    {
+      "name": "Body",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.19,
+      "z_max": 0.33,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.26": 1
+      }
+    },
+    {
+      "name": "Belt",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.21,
+      "z_max": 0.23,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.22": 1
+      }
+    },
+    {
+      "name": "Buckle",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.2125,
+      "z_max": 0.2275,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.22": 1
+      }
+    },
+    {
+      "name": "Strap_0",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.1679,
+      "z_max": 0.228,
+      "center_x_counts": {
+        "0.198": 1
+      },
+      "center_y_counts": {
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.198": 1
+      }
+    },
+    {
+      "name": "Strap_1",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.1679,
+      "z_max": 0.228,
+      "center_x_counts": {
+        "-0.198": 1
+      },
+      "center_y_counts": {
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.198": 1
+      }
+    },
+    {
+      "name": "Shoulder_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.285,
+      "z_max": 0.335,
+      "center_x_counts": {
+        "-0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.31": 1
+      }
+    },
+    {
+      "name": "Arm_Upper_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.22,
+      "z_max": 0.3,
+      "center_x_counts": {
+        "-0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.26": 1
+      }
+    },
+    {
+      "name": "Arm_Lower_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.14,
+      "z_max": 0.22,
+      "center_x_counts": {
+        "-0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.18": 1
+      }
+    },
+    {
+      "name": "Hand_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.11,
+      "z_max": 0.15,
+      "center_x_counts": {
+        "-0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.13": 1
+      }
+    },
+    {
+      "name": "Shoulder_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.285,
+      "z_max": 0.335,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.31": 1
+      }
+    },
+    {
+      "name": "Arm_Upper_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.22,
+      "z_max": 0.3,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.26": 1
+      }
+    },
+    {
+      "name": "Arm_Lower_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.14,
+      "z_max": 0.22,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.18": 1
+      }
+    },
+    {
+      "name": "Hand_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.11,
+      "z_max": 0.15,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.13": 1
+      }
+    },
+    {
+      "name": "ScepterRod",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.13,
+      "z_max": 0.37,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.25": 1
+      }
+    },
+    {
+      "name": "Sph_0.15",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.138,
+      "z_max": 0.162,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.15": 1
+      }
+    },
+    {
+      "name": "Sph_0.2",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.188,
+      "z_max": 0.212,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.2": 1
+      }
+    },
+    {
+      "name": "Sph_0.25",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.238,
+      "z_max": 0.262,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.25": 1
+      }
+    },
+    {
+      "name": "Sph_0.3",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.288,
+      "z_max": 0.312,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.3": 1
+      }
+    },
+    {
+      "name": "ScepterTop",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.365,
+      "z_max": 0.395,
+      "center_x_counts": {
+        "0.065": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.38": 1
+      }
+    },
+    {
+      "name": "Head",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.3305,
+      "z_max": 0.4295,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.0": 1
+      },
+      "center_z_counts": {
+        "0.38": 1
+      }
+    },
+    {
+      "name": "Nose",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.368,
+      "z_max": 0.392,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.38": 1
+      }
+    },
+    {
+      "name": "EyeWhite_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.382,
+      "z_max": 0.398,
+      "center_x_counts": {
+        "-0.02": 1
+      },
+      "center_y_counts": {
+        "-0.038": 1
+      },
+      "center_z_counts": {
+        "0.39": 1
+      }
+    },
+    {
+      "name": "Pupil_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.386,
+      "z_max": 0.394,
+      "center_x_counts": {
+        "-0.02": 1
+      },
+      "center_y_counts": {
+        "-0.044": 1
+      },
+      "center_z_counts": {
+        "0.39": 1
+      }
+    },
+    {
+      "name": "Brow_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.3985,
+      "z_max": 0.4015,
+      "center_x_counts": {
+        "-0.02": 1
+      },
+      "center_y_counts": {
+        "-0.042": 1
+      },
+      "center_z_counts": {
+        "0.4": 1
+      }
+    },
+    {
+      "name": "Must_L",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.363,
+      "z_max": 0.377,
+      "center_x_counts": {
+        "-0.015": 1
+      },
+      "center_y_counts": {
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.37": 1
+      }
+    },
+    {
+      "name": "EyeWhite_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.382,
+      "z_max": 0.398,
+      "center_x_counts": {
+        "0.02": 1
+      },
+      "center_y_counts": {
+        "-0.038": 1
+      },
+      "center_z_counts": {
+        "0.39": 1
+      }
+    },
+    {
+      "name": "Pupil_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.386,
+      "z_max": 0.394,
+      "center_x_counts": {
+        "0.02": 1
+      },
+      "center_y_counts": {
+        "-0.044": 1
+      },
+      "center_z_counts": {
+        "0.39": 1
+      }
+    },
+    {
+      "name": "Brow_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.3985,
+      "z_max": 0.4015,
+      "center_x_counts": {
+        "0.02": 1
+      },
+      "center_y_counts": {
+        "-0.042": 1
+      },
+      "center_z_counts": {
+        "0.4": 1
+      }
+    },
+    {
+      "name": "Must_R",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.363,
+      "z_max": 0.377,
+      "center_x_counts": {
+        "0.015": 1
+      },
+      "center_y_counts": {
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.37": 1
+      }
+    },
+    {
+      "name": "Mouth",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.35,
+      "z_max": 0.36,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.042": 1
+      },
+      "center_z_counts": {
+        "0.355": 1
+      }
+    },
+    {
+      "name": "Teeth",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.351,
+      "z_max": 0.359,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.046": 1
+      },
+      "center_z_counts": {
+        "0.355": 1
+      }
+    },
+    {
+      "name": "Beard",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.295,
+      "z_max": 0.365,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.03": 1
+      },
+      "center_z_counts": {
+        "0.33": 1
+      }
+    },
+    {
+      "name": "Collar",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.3133,
+      "z_max": 0.3472,
+      "center_x_counts": {
+        "0.002": 1
+      },
+      "center_y_counts": {
+        "-0.001": 1
+      },
+      "center_z_counts": {
+        "0.33": 1
+      }
+    },
+    {
+      "name": "HatBrim",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.415,
+      "z_max": 0.425,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.42": 1
+      }
+    },
+    {
+      "name": "HatCrown",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.54,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.48": 1
+      }
+    },
+    {
+      "name": "HatTri_0",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.46,
+      "center_x_counts": {
+        "0.056": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.44": 1
+      }
+    },
+    {
+      "name": "HatTri_1",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.46,
+      "center_x_counts": {
+        "-0.028": 1
+      },
+      "center_y_counts": {
+        "0.048": 1
+      },
+      "center_z_counts": {
+        "0.44": 1
+      }
+    },
+    {
+      "name": "HatTri_2",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.46,
+      "center_x_counts": {
+        "-0.028": 1
+      },
+      "center_y_counts": {
+        "-0.048": 1
+      },
+      "center_z_counts": {
+        "0.44": 1
+      }
+    },
+    {
+      "name": "HatTri_3",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.46,
+      "center_x_counts": {
+        "0.056": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.44": 1
+      }
+    },
+    {
+      "name": "HatTri_4",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.46,
+      "center_x_counts": {
+        "-0.028": 1
+      },
+      "center_y_counts": {
+        "0.048": 1
+      },
+      "center_z_counts": {
+        "0.44": 1
+      }
+    },
+    {
+      "name": "HatTri_5",
+      "kind": "mesh",
+      "count": 1,
+      "z_min": 0.42,
+      "z_max": 0.46,
+      "center_x_counts": {
+        "-0.028": 1
+      },
+      "center_y_counts": {
+        "-0.048": 1
+      },
+      "center_z_counts": {
+        "0.44": 1
+      }
+    }
+  ]
+}

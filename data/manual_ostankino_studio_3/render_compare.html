@@ -1,0 +1,56 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<style>body{margin:0;background:#16181a;color:#fff;font:15px system-ui}#status{padding:12px}button{padding:10px 20px;margin:8px}img{max-width:48%;height:auto}canvas{display:block}header{position:sticky;top:0;z-index:2;background:#16181a}</style>
+<header><div id="status">Загрузка модели…</div><button id="download" disabled>Скачать коллаж PNG</button><button id="zip" disabled>Скачать рендеры PNG</button></header><div id="previews"></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {Reflector} from 'three/addons/objects/Reflector.js';
+const status=document.getElementById('status');
+const renderW=1120,renderH=680;
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(renderW,renderH);renderer.setPixelRatio(1);
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.18;
+const scene=new THREE.Scene();scene.background=new THREE.Color('#36302b');
+const loader=new GLTFLoader();
+const gltf=await loader.loadAsync('/data/manual_ostankino_studio_3/ostankino_studio_3.glb');
+scene.add(gltf.scene);
+scene.add(new THREE.HemisphereLight(0xfff5e6,0x9a7180,1.6));
+const extra=new THREE.DirectionalLight(0xfff2de,.6);extra.position.set(-2,5,2);scene.add(extra);
+// Render the mirror material with a real planar reflection of this scene.
+const mirrors=[];
+gltf.scene.traverse(o=>{if(o.isMesh&&o.material?.name?.includes('Mirror polished silver')){mirrors.push(o);}});
+if(mirrors.length){
+  for(const o of mirrors)o.visible=false;
+  const reflection=new Reflector(new THREE.PlaneGeometry(3.23,2.15),{clipBias:.002,textureWidth:680,textureHeight:460,color:0xffffff,multisample:0});
+  reflection.position.set(3.333,1.18,4.455);reflection.rotation.y=-Math.PI/2;scene.add(reflection);
+}
+const shots=[
+ {name:'01 — к экрану',file:'01_screen.png',photo:'00_cover_ta-3-2-2.jpg',p:[0,1.67,5.60],t:[.18,1.61,-5.95],fov:59},
+ {name:'02 — диагональный вид',file:'02_diagonal.png',photo:'02_ta-3-3-1.jpg',p:[1.03,1.67,5.30],t:[-1.7,1.67,-5.65],fov:60},
+ {name:'03 — к аппаратной',file:'03_control_room.png',photo:'03_ta-3-4-1.jpg',p:[-0.95,1.64,-5.57],t:[-.95,1.68,5.8],fov:61}
+];
+const camera=new THREE.PerspectiveCamera(60,renderW/renderH,.05,80);
+const collage=document.createElement('canvas');collage.width=renderW*2+54;collage.height=3*(renderH+46)+102;
+let ctx=collage.getContext('2d');ctx.fillStyle='#f7f6f3';ctx.fillRect(0,0,collage.width,collage.height);
+ctx.fillStyle='#222';ctx.font='bold 34px system-ui';ctx.fillText('Студия звукозаписи №3 · Останкино',24,47);
+ctx.font='22px system-ui';ctx.fillStyle='#555';ctx.fillText('Исходная фотография',24,86);ctx.fillText('Рендер 3D-модели',renderW+34,86);
+const images=[];
+function cropFit(im,x,y,w,h){const sc=Math.max(w/im.naturalWidth,h/im.naturalHeight);const sw=w/sc,sh=h/sc;ctx.drawImage(im,(im.naturalWidth-sw)/2,(im.naturalHeight-sh)/2,sw,sh,x,y,w,h);}
+async function loadImg(src){let i=new Image();i.src=src;await i.decode();return i;}
+for(let i=0;i<shots.length;i++){
+ const s=shots[i];status.textContent='Рендер '+(i+1)+' из 3…';
+ camera.position.set(...s.p);camera.lookAt(...s.t);camera.fov=s.fov;camera.updateProjectionMatrix();renderer.render(scene,camera);
+ const result=renderer.domElement.toDataURL('image/png');images.push({file:s.file,data:result});
+ const p=await loadImg('/examples/ostankino_studio_3_photos/'+s.photo);const r=await loadImg(result);
+ const y=106+i*(renderH+46);ctx.fillStyle='#454545';ctx.font='20px system-ui';ctx.fillText(s.name,24,y+25);
+ cropFit(p,24,y+34,renderW,renderH);ctx.drawImage(r,renderW+34,y+34,renderW,renderH);
+ const panel=document.createElement('div'); panel.append(p,r); document.getElementById('previews').append(panel);
+}
+function download(url,name){const a=document.createElement('a');a.href=url;a.download=name;a.click();}
+document.getElementById('download').disabled=false;document.getElementById('download').onclick=()=>collage.toBlob(b=>{const u=URL.createObjectURL(b);download(u,'ostankino_studio_3_compare.png');setTimeout(()=>URL.revokeObjectURL(u),10000);});
+document.getElementById('zip').disabled=false;document.getElementById('zip').textContent='Скачать рендеры по отдельности';document.getElementById('zip').onclick=()=>images.forEach((im,i)=>setTimeout(()=>download(im.data,im.file),i*500));
+status.textContent='Готово: три рендера и коллаж';
+</script></html>

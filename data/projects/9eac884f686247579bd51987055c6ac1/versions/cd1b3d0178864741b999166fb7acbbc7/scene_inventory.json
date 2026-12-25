@@ -1,0 +1,600 @@
+{
+  "mesh_count": 78,
+  "dimensions_m": [
+    0.135,
+    0.12,
+    0.48
+  ],
+  "groups": [
+    {
+      "name": "base",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.0,
+      "z_max": 0.04,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.02": 1
+      }
+    },
+    {
+      "name": "lever",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.08,
+      "z_max": 0.4,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.05": 1
+      },
+      "center_z_counts": {
+        "0.24": 1
+      }
+    },
+    {
+      "name": "boot_foot",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.04,
+      "z_max": 0.06,
+      "center_x_counts": {
+        "-0.025": 1,
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "-0.01": 2
+      },
+      "center_z_counts": {
+        "0.05": 2
+      }
+    },
+    {
+      "name": "boot_shaft",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.06,
+      "z_max": 0.12,
+      "center_x_counts": {
+        "-0.025": 1,
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.09": 2
+      }
+    },
+    {
+      "name": "pant",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.12,
+      "z_max": 0.2,
+      "center_x_counts": {
+        "-0.025": 1,
+        "0.025": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.16": 2
+      }
+    },
+    {
+      "name": "jacket_lower",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.19,
+      "z_max": 0.25,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.22": 1
+      }
+    },
+    {
+      "name": "jacket_upper",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.25,
+      "z_max": 0.31,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.28": 1
+      }
+    },
+    {
+      "name": "belt",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.2425,
+      "z_max": 0.2575,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.25": 1
+      }
+    },
+    {
+      "name": "vest",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.25,
+      "z_max": 0.31,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.031": 1
+      },
+      "center_z_counts": {
+        "0.28": 1
+      }
+    },
+    {
+      "name": "flap",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.195,
+      "z_max": 0.245,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.036": 1
+      },
+      "center_z_counts": {
+        "0.22": 1
+      }
+    },
+    {
+      "name": "cross1",
+      "kind": "beam",
+      "count": 3,
+      "z_min": 0.2486,
+      "z_max": 0.3114,
+      "center_x_counts": {
+        "0.0": 3
+      },
+      "center_y_counts": {
+        "-0.032": 3
+      },
+      "center_z_counts": {
+        "0.26": 1,
+        "0.28": 1,
+        "0.3": 1
+      }
+    },
+    {
+      "name": "cross2",
+      "kind": "beam",
+      "count": 3,
+      "z_min": 0.2486,
+      "z_max": 0.3114,
+      "center_x_counts": {
+        "0.0": 3
+      },
+      "center_y_counts": {
+        "-0.032": 3
+      },
+      "center_z_counts": {
+        "0.26": 1,
+        "0.28": 1,
+        "0.3": 1
+      }
+    },
+    {
+      "name": "dot",
+      "kind": "cylinder",
+      "count": 3,
+      "z_min": 0.258,
+      "z_max": 0.302,
+      "center_x_counts": {
+        "0.0": 3
+      },
+      "center_y_counts": {
+        "-0.034": 3
+      },
+      "center_z_counts": {
+        "0.26": 1,
+        "0.28": 1,
+        "0.3": 1
+      }
+    },
+    {
+      "name": "flap_cross1",
+      "kind": "beam",
+      "count": 3,
+      "z_min": 0.1886,
+      "z_max": 0.2514,
+      "center_x_counts": {
+        "0.0": 3
+      },
+      "center_y_counts": {
+        "-0.037": 3
+      },
+      "center_z_counts": {
+        "0.2": 1,
+        "0.22": 1,
+        "0.24": 1
+      }
+    },
+    {
+      "name": "flap_cross2",
+      "kind": "beam",
+      "count": 3,
+      "z_min": 0.1886,
+      "z_max": 0.2514,
+      "center_x_counts": {
+        "0.0": 3
+      },
+      "center_y_counts": {
+        "-0.037": 3
+      },
+      "center_z_counts": {
+        "0.2": 1,
+        "0.22": 1,
+        "0.24": 1
+      }
+    },
+    {
+      "name": "flap_dot",
+      "kind": "cylinder",
+      "count": 3,
+      "z_min": 0.198,
+      "z_max": 0.242,
+      "center_x_counts": {
+        "0.0": 3
+      },
+      "center_y_counts": {
+        "-0.038": 3
+      },
+      "center_z_counts": {
+        "0.2": 1,
+        "0.22": 1,
+        "0.24": 1
+      }
+    },
+    {
+      "name": "arm_upper",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.25,
+      "z_max": 0.31,
+      "center_x_counts": {
+        "-0.055": 1,
+        "0.055": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.28": 2
+      }
+    },
+    {
+      "name": "arm_lower",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.21,
+      "z_max": 0.25,
+      "center_x_counts": {
+        "-0.055": 1,
+        "0.055": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.23": 2
+      }
+    },
+    {
+      "name": "hand",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.19,
+      "z_max": 0.21,
+      "center_x_counts": {
+        "-0.055": 1,
+        "0.055": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.2": 2
+      }
+    },
+    {
+      "name": "staff",
+      "kind": "cylinder",
+      "count": 1,
+      "z_min": 0.19,
+      "z_max": 0.31,
+      "center_x_counts": {
+        "-0.055": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.25": 1
+      }
+    },
+    {
+      "name": "staff_bead",
+      "kind": "cylinder",
+      "count": 4,
+      "z_min": 0.2,
+      "z_max": 0.275,
+      "center_x_counts": {
+        "-0.055": 4
+      },
+      "center_y_counts": {
+        "0.0": 4
+      },
+      "center_z_counts": {
+        "0.208": 1,
+        "0.227": 1,
+        "0.248": 1,
+        "0.267": 1
+      }
+    },
+    {
+      "name": "staff_top",
+      "kind": "cylinder",
+      "count": 1,
+      "z_min": 0.28,
+      "z_max": 0.31,
+      "center_x_counts": {
+        "-0.055": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.295": 1
+      }
+    },
+    {
+      "name": "head",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.32,
+      "z_max": 0.38,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.35": 1
+      }
+    },
+    {
+      "name": "nose",
+      "kind": "cylinder",
+      "count": 1,
+      "z_min": 0.342,
+      "z_max": 0.358,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.035": 1
+      },
+      "center_z_counts": {
+        "0.35": 1
+      }
+    },
+    {
+      "name": "eye_white",
+      "kind": "cylinder",
+      "count": 2,
+      "z_min": 0.359,
+      "z_max": 0.371,
+      "center_x_counts": {
+        "-0.015": 1,
+        "0.015": 1
+      },
+      "center_y_counts": {
+        "-0.027": 2
+      },
+      "center_z_counts": {
+        "0.365": 2
+      }
+    },
+    {
+      "name": "eye_blue",
+      "kind": "cylinder",
+      "count": 2,
+      "z_min": 0.362,
+      "z_max": 0.368,
+      "center_x_counts": {
+        "-0.015": 1,
+        "0.015": 1
+      },
+      "center_y_counts": {
+        "-0.029": 2
+      },
+      "center_z_counts": {
+        "0.365": 2
+      }
+    },
+    {
+      "name": "eyebrow",
+      "kind": "cylinder",
+      "count": 2,
+      "z_min": 0.373,
+      "z_max": 0.377,
+      "center_x_counts": {
+        "-0.015": 1,
+        "0.015": 1
+      },
+      "center_y_counts": {
+        "-0.026": 2
+      },
+      "center_z_counts": {
+        "0.375": 2
+      }
+    },
+    {
+      "name": "mustache",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.331,
+      "z_max": 0.339,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.03": 1
+      },
+      "center_z_counts": {
+        "0.335": 1
+      }
+    },
+    {
+      "name": "mouth",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.3225,
+      "z_max": 0.3275,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.026": 1
+      },
+      "center_z_counts": {
+        "0.325": 1
+      }
+    },
+    {
+      "name": "tooth",
+      "kind": "box",
+      "count": 3,
+      "z_min": 0.323,
+      "z_max": 0.327,
+      "center_x_counts": {
+        "-0.006": 1,
+        "0.0": 1,
+        "0.006": 1
+      },
+      "center_y_counts": {
+        "-0.029": 3
+      },
+      "center_z_counts": {
+        "0.325": 3
+      }
+    },
+    {
+      "name": "beard",
+      "kind": "box",
+      "count": 1,
+      "z_min": 0.295,
+      "z_max": 0.325,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "-0.02": 1
+      },
+      "center_z_counts": {
+        "0.31": 1
+      }
+    },
+    {
+      "name": "fur",
+      "kind": "cylinder",
+      "count": 16,
+      "z_min": 0.3,
+      "z_max": 0.32,
+      "center_x_counts": {
+        "0.042": 2,
+        "0.032": 2,
+        "0.017": 2,
+        "0.0": 2,
+        "-0.017": 2,
+        "-0.032": 2,
+        "-0.042": 2,
+        "0.045": 1,
+        "-0.045": 1
+      },
+      "center_y_counts": {
+        "0.0": 2,
+        "0.017": 2,
+        "0.032": 2,
+        "0.042": 2,
+        "-0.017": 2,
+        "-0.032": 2,
+        "-0.042": 2,
+        "0.045": 1,
+        "-0.045": 1
+      },
+      "center_z_counts": {
+        "0.31": 16
+      }
+    },
+    {
+      "name": "hat",
+      "kind": "cylinder",
+      "count": 1,
+      "z_min": 0.38,
+      "z_max": 0.48,
+      "center_x_counts": {
+        "0.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 1
+      },
+      "center_z_counts": {
+        "0.43": 1
+      }
+    },
+    {
+      "name": "crown_spike",
+      "kind": "beam",
+      "count": 4,
+      "z_min": 0.38,
+      "z_max": 0.43,
+      "center_x_counts": {
+        "0.0": 2,
+        "0.04": 1,
+        "-0.04": 1
+      },
+      "center_y_counts": {
+        "0.0": 2,
+        "0.04": 1,
+        "-0.04": 1
+      },
+      "center_z_counts": {
+        "0.405": 4
+      }
+    }
+  ]
+}

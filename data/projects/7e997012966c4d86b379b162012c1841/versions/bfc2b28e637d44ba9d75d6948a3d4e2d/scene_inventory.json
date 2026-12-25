@@ -1,0 +1,138 @@
+{
+  "mesh_count": 34,
+  "dimensions_m": [
+    2.14,
+    1.04,
+    3.4462
+  ],
+  "groups": [
+    {
+      "name": "post",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 3.0,
+      "center_x_counts": {
+        "-1.0": 2,
+        "1.0": 2
+      },
+      "center_y_counts": {
+        "-0.45": 2,
+        "0.45": 2
+      },
+      "center_z_counts": {
+        "1.5": 4
+      }
+    },
+    {
+      "name": "foot",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 0.02,
+      "center_x_counts": {
+        "-1.0": 2,
+        "1.0": 2
+      },
+      "center_y_counts": {
+        "-0.45": 2,
+        "0.45": 2
+      },
+      "center_z_counts": {
+        "0.01": 4
+      }
+    },
+    {
+      "name": "beam",
+      "kind": "box",
+      "count": 4,
+      "z_min": 1.39,
+      "z_max": 2.76,
+      "center_x_counts": {
+        "0.0": 4
+      },
+      "center_y_counts": {
+        "-0.45": 2,
+        "0.45": 2
+      },
+      "center_z_counts": {
+        "1.45": 2,
+        "2.7": 2
+      }
+    },
+    {
+      "name": "diag",
+      "kind": "beam",
+      "count": 10,
+      "z_min": 0.1638,
+      "z_max": 3.4462,
+      "center_x_counts": {
+        "-1.0": 5,
+        "1.0": 5
+      },
+      "center_y_counts": {
+        "0.0": 10
+      },
+      "center_z_counts": {
+        "0.505": 2,
+        "1.155": 2,
+        "1.805": 2,
+        "2.455": 2,
+        "3.105": 2
+      }
+    },
+    {
+      "name": "tie_bot",
+      "kind": "box",
+      "count": 2,
+      "z_min": 0.16,
+      "z_max": 0.2,
+      "center_x_counts": {
+        "-1.0": 1,
+        "1.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.18": 2
+      }
+    },
+    {
+      "name": "tie_top",
+      "kind": "box",
+      "count": 2,
+      "z_min": 2.76,
+      "z_max": 2.8,
+      "center_x_counts": {
+        "-1.0": 1,
+        "1.0": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "2.78": 2
+      }
+    },
+    {
+      "name": "conn",
+      "kind": "box",
+      "count": 8,
+      "z_min": 1.37,
+      "z_max": 2.78,
+      "center_x_counts": {
+        "-1.0": 4,
+        "1.0": 4
+      },
+      "center_y_counts": {
+        "-0.45": 4,
+        "0.45": 4
+      },
+      "center_z_counts": {
+        "1.45": 4,
+        "2.7": 4
+      }
+    }
+  ]
+}

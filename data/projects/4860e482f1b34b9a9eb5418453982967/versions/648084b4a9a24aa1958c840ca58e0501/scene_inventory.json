@@ -1,0 +1,185 @@
+{
+  "mesh_count": 32,
+  "dimensions_m": [
+    2.86,
+    1.26,
+    3.6
+  ],
+  "groups": [
+    {
+      "name": "post",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 3.6,
+      "center_x_counts": {
+        "-1.35": 2,
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "-0.55": 2,
+        "0.55": 2
+      },
+      "center_z_counts": {
+        "1.8": 4
+      }
+    },
+    {
+      "name": "plate",
+      "kind": "box",
+      "count": 4,
+      "z_min": 0.0,
+      "z_max": 0.02,
+      "center_x_counts": {
+        "-1.35": 2,
+        "1.35": 2
+      },
+      "center_y_counts": {
+        "-0.55": 2,
+        "0.55": 2
+      },
+      "center_z_counts": {
+        "0.01": 4
+      }
+    },
+    {
+      "name": "beam",
+      "kind": "box",
+      "count": 4,
+      "z_min": 1.14,
+      "z_max": 2.46,
+      "center_x_counts": {
+        "0.0": 4
+      },
+      "center_y_counts": {
+        "-0.55": 2,
+        "0.55": 2
+      },
+      "center_z_counts": {
+        "1.2": 2,
+        "2.4": 2
+      }
+    },
+    {
+      "name": "diag1",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.1838,
+      "z_max": 1.0162,
+      "center_x_counts": {
+        "-1.35": 1,
+        "1.35": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.6": 2
+      }
+    },
+    {
+      "name": "diag2",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 0.1838,
+      "z_max": 1.0162,
+      "center_x_counts": {
+        "-1.35": 1,
+        "1.35": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "0.6": 2
+      }
+    },
+    {
+      "name": "diag3",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.3838,
+      "z_max": 2.2162,
+      "center_x_counts": {
+        "-1.35": 1,
+        "1.35": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "1.8": 2
+      }
+    },
+    {
+      "name": "diag4",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 1.3838,
+      "z_max": 2.2162,
+      "center_x_counts": {
+        "-1.35": 1,
+        "1.35": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "1.8": 2
+      }
+    },
+    {
+      "name": "diag5",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 2.5838,
+      "z_max": 3.4162,
+      "center_x_counts": {
+        "-1.35": 1,
+        "1.35": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.0": 2
+      }
+    },
+    {
+      "name": "diag6",
+      "kind": "beam",
+      "count": 2,
+      "z_min": 2.5838,
+      "z_max": 3.4162,
+      "center_x_counts": {
+        "-1.35": 1,
+        "1.35": 1
+      },
+      "center_y_counts": {
+        "0.0": 2
+      },
+      "center_z_counts": {
+        "3.0": 2
+      }
+    },
+    {
+      "name": "bracket",
+      "kind": "box",
+      "count": 8,
+      "z_min": 1.125,
+      "z_max": 2.475,
+      "center_x_counts": {
+        "-1.35": 4,
+        "1.35": 4
+      },
+      "center_y_counts": {
+        "-0.55": 4,
+        "0.55": 4
+      },
+      "center_z_counts": {
+        "1.2": 4,
+        "2.4": 4
+      }
+    }
+  ]
+}

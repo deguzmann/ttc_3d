@@ -1,0 +1,15 @@
+{
+  "bays": 1,
+  "bay_width_m": 2.0,
+  "depth_m": 0.9,
+  "height_m": 3.0,
+  "levels": 2,
+  "post_m": 0.08,
+  "beam_m": 0.1,
+  "deck_m": 0.025,
+  "frame_color": "#B0B0B0",
+  "beam_color": "#C84A20",
+  "deck_color": "#A1A5AB",
+  "bracing": true,
+  "decking": false
+}

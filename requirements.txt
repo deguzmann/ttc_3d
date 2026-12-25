@@ -1,0 +1,7 @@
+# Direct dependencies chosen from the tested Python 3.13 environments.
+streamlit==1.62.0
+langgraph==1.2.20
+langchain-openai==1.7.4
+langchain-core==1.8.0
+python-dotenv==1.2.3
+Pillow==12.3.0
